@@ -29,8 +29,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [Visit Site](https://www.frontendmentor.io/solutions/social-media-theme-switcher-N2Rnarw0Ch)
+- Live Site URL: [Visit Site](https://manogul518.github.io/FM-Theme-Switcher-Social-Dashboard/)
 
 ## My process
 
@@ -47,4 +47,4 @@ I thought the theme switcher functionality would take 100s of lines of JavaScrip
 ## Author
 
 - Frontend Mentor - [@ManoGul518](https://www.frontendmentor.io/profile/ManoGul518)
-- Twitter - [@ManoGul518](https://www.github.com/ManoGul518)
+- GitHub - [@ManoGul518](https://www.github.com/ManoGul518)
